@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/mysql', function(){
     try {
-        DB::connection()->getPdo();
+        DB::connection('MyConnection')->getPdo();
         echo 'DB Connection: ' . DB::connection()->getDatabaseName();
     } catch (\Exception $e) {
         die("Error connecting to the database. Error: " . $e->getMessage());
