@@ -1,0 +1,1 @@
+php artisan migrate:refresh --seeder=UsersTableSeeder - refresh all the tables and seed them.
